@@ -21,7 +21,7 @@ First of all, you are going to need GIT.  Git is a version control system and if
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image.png](http://playn.googlecode.com/files/11-3-2011_image.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image.png)
 
 
 
@@ -33,7 +33,7 @@ Now type “git clone https://github.com/threerings/playn.git” and it should l
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-1.png](http://playn.googlecode.com/files/11-3-2011_image-1.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-1.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-1.png)
 
 
 
@@ -42,7 +42,7 @@ And after running, it should create a directory called playn whose contents look
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-2.png](http://playn.googlecode.com/files/11-3-2011_image-2.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-2.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-2.png)
 
 
 
@@ -66,7 +66,7 @@ First we need to install the M2E ( Maven ) plugin.  You need to do this inside E
 In the dialog that pops up pull down the “Works with” box and select “http://download.eclipse.org/releases/indigo/201109230900”.  In a few seconds it will populate a list of options, you want to expand Collaboration and select “m2e – Maven Integration for Eclipse” then click Next, like this:
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-3.png](http://playn.googlecode.com/files/11-3-2011_image-3.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-3.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-3.png)
 
 
 
@@ -80,14 +80,14 @@ Now we need to add the two Google specific libraries, the Google Eclipse Plugin 
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-4.png](http://playn.googlecode.com/files/11-3-2011_image-4.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-4.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-4.png)
 
 
 Now click OK and it will again populate the list of selections available.  We need to add another repository for the Android Plugin as well, this repository is located at http://dl-ssl.google.com/android/eclipse/ like such:
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-5.png](http://playn.googlecode.com/files/11-3-2011_image-5.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-5.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-5.png)
 
 
 
@@ -96,21 +96,21 @@ Alright, now that those are both added, back in the Install New Software screen,
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-6.png](http://playn.googlecode.com/files/11-3-2011_image-6.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-6.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-6.png)
 
 
 Finally click Next, Next again, agree to license terms, then Finish.  It will proceed installing the Android tools, you may receive the following warning:
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-7.png](http://playn.googlecode.com/files/11-3-2011_image-7.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-7.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-7.png)
 
 
 
 Simply click OK.  Once completed it will ask you to Restart again, choose “Restart Now”.  Now all we need to do is configure the Google Plugin.  Follow the exact same process, Help->Install New Software… and this time in Work With select the Google repository.  I am not specifically sure exactly which plugins and SDKs are required by PlayN, so I simply clicked Select All… disk space is cheap these days right?
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-8.png](http://playn.googlecode.com/files/11-3-2011_image-8.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-8.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-8.png)
 
 
 
@@ -123,14 +123,14 @@ Now that all the tools are created, we need to configure our project.  This is w
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-9.png](http://playn.googlecode.com/files/11-3-2011_image-9.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-9.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-9.png)
 
 
 
 You want to select Maven->Existing Maven Projects.  Now for Root Directory you want to navigate to the place Git installed PlayN, in my case c:\playn.  Stupidly you can’t just type the path, you have to hit the Browse button or it won’t well… do whatever it does. Speaking of which, whatever exactly it is doing takes a few minutes.  Many moons later it should look like this:
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-10.png](http://playn.googlecode.com/files/11-3-2011_image-10.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-10.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-10.png)
 
 
 
@@ -144,7 +144,7 @@ Now you have to run the Maven install for playn-archetype.  To do so, switch to 
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-11.png](http://playn.googlecode.com/files/11-3-2011_image-11.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-11.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-11.png)
 
 
 
@@ -159,7 +159,7 @@ Now scroll down and select Maven->Maven Project, like this:
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-12.png](http://playn.googlecode.com/files/11-3-2011_image-12.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-12.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-12.png)
 
 
 
@@ -170,7 +170,7 @@ Click Next, choose your location, I clicked Browse and navigated to my default w
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-13.png](http://playn.googlecode.com/files/11-3-2011_image-13.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-13.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-13.png)
 
 
 
@@ -186,7 +186,7 @@ This next screen is again typical Java of making things look way more complex th
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-14.png](http://playn.googlecode.com/files/11-3-2011_image-14.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-14.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-14.png)
 
 
 
@@ -203,7 +203,7 @@ Now your Project is created.  If you look in Package Explorer you will now see i
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-15.png](http://playn.googlecode.com/files/11-3-2011_image-15.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-15.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-15.png)
 
 
 
@@ -214,7 +214,7 @@ Now it’s a matter of getting things to actually run.  Since we are working on 
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-16.png](http://playn.googlecode.com/files/11-3-2011_image-16.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-16.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-16.png)
 
 
 
@@ -226,7 +226,7 @@ After selecting Java Application a window will pop up asking you to Select your 
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-17.png](http://playn.googlecode.com/files/11-3-2011_image-17.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-17.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-17.png)
 
 
 
@@ -238,6 +238,6 @@ Click it and press OK, and finally the fruit of all our labours!  Our game.
 
 
 
-![http://playn.googlecode.com/files/11-3-2011_image-18.png](http://playn.googlecode.com/files/11-3-2011_image-18.png)
+![https://storage.googleapis.com/playn-downloads/11-3-2011_image-18.png](https://storage.googleapis.com/playn-downloads/11-3-2011_image-18.png)
 
 
