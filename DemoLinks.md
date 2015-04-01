@@ -48,9 +48,11 @@
 
 ### <a href='http://www.tupsu.com'>Tupsu</a> <a href='https://play.google.com/store/apps/details?id=gabumba.tupsu.android'>Android</a> / <a href='https://itunes.apple.com/us/app/tupsu-furry-little-monster/id583724030?ls=1&mt=8'>iOS</a> / <a href='http://gabumba.com/tupsu/Tupsu.html'>HTML5</a>
 <img src='https://storage.googleapis.com/playn-downloads/tupsu-furry-little-monster-2012-12-18.png' width='80%'>
-###
-Huizbrett – the game <a href='https://play.google.com/store/apps/details?id=com.fleckdalm.huizbrett'>Android</a> / <a href='http://android-apps.at.vu/wordpress/huizbrett-the-game/'>HTML5</a>###
-Gravity Run <a href='http://gravityrun.appspot.com'>HTML5</a> / <a href='http://play.google.com/store/apps/details?id=com.irwinideas.gravity.android'>Android</a> / <a href='https://itunes.apple.com/us/app/gravity-episode-1/id597188560?mt=8&uo=4'>iOS</a>
+
+### Huizbrett – the game <a href='https://play.google.com/store/apps/details?id=com.fleckdalm.huizbrett'>Android</a> / <a href='http://android-apps.at.vu/wordpress/huizbrett-the-game/'>HTML5</a>
+
+### Gravity Run <a href='http://gravityrun.appspot.com'>HTML5</a> / <a href='http://play.google.com/store/apps/details?id=com.irwinideas.gravity.android'>Android</a> / <a href='https://itunes.apple.com/us/app/gravity-episode-1/id597188560?mt=8&uo=4'>iOS</a>
+
 ### Elite Puzzle - <a href='https://play.google.com/store/apps/details?id=de.w2games.elite.puzzle.android'>Android</a>
 <img src='https://storage.googleapis.com/playn-downloads/playn_elite_puzzle_2013-04-02.jpg' width='80%'>
 
