@@ -58,7 +58,7 @@ PlayN 1.9 is the final major release in the PlayN 1.x series. Only bug fix relea
   * (HTML) Added `HtmlPlatform.Config.rootId` for using a root element id other than `playn-root`.
 
 ## PlayN v1.8 ##
-  * Notes on migrating a project from 1.7 to 1.8 are at [Migrating17to18](Migrating17to18.md).
+  * Notes on migrating a project from 1.7 to 1.8 are at [Migrating17to18](Migrating17to18).
   * Below is a summary of the interesting changes.
 
 ### Core ###
@@ -112,13 +112,13 @@ PlayN 1.9 is the final major release in the PlayN 1.x series. Only bug fix relea
   * (iOS) Fixed long standing bug with `SurfaceImage` (originally in `SurfaceLayer`). No longer will the last rendered surface sometimes not show up.
 
 ## PlayN v1.7 ##
-  * Notes on migrating a project from 1.6 to 1.7 are at [Migrating16to17](Migrating16to17.md).
+  * Notes on migrating a project from 1.6 to 1.7 are at [Migrating16to17](Migrating16to17).
   * Below is a summary of the interesting changes.
 
 ### Core ###
   * Added `SurfaceImage`, deprecated `SurfaceLayer`. `SurfaceImage` allows surfaces to be drawn and then shared among multiple `ImageLayer` instances, just like a normal image. In addition to simplifying the API, this allows a `SurfaceImage` to be used as a repeating background, and/or stretched like any other `Image` in an `ImageLayer`.
   * Added `Surface.drawLayer`. This allows you to capture a "snapshot" of a scene graph into a `Surface`. On GL-based backends, this executes all custom shaders and is essentially identical to the normal rendering pipeline except that the results are written to a separate texture instead of the framebuffer. This opens the door to all sorts of fun stuff.
-  * Restructured `Game` interface. Now `Game.Default` implements the previously mandated `update`/`paint` model (and improves rendering smoothness for that model), and the bare `Game` interface allows a `Game` to implement whatever approach to separating physics from rendering that a game desires. See the [Migrating16to17](Migrating16to17.md) for the code changes needed to use `Game.Default`
+  * Restructured `Game` interface. Now `Game.Default` implements the previously mandated `update`/`paint` model (and improves rendering smoothness for that model), and the bare `Game` interface allows a `Game` to implement whatever approach to separating physics from rendering that a game desires. See the [Migrating16to17](Migrating16to17) for the code changes needed to use `Game.Default`
   * Added `Clock` to simplify life for libraries and games that need to handle interpolation of update/paint times.
   * Added `PlayN.tick` which returns a high-precision timestamp that's useful for animation.
   * Added `Net.Builder` which allows one to build HTTP requests with custom headers, supply binary POST payloads (except on HTML backend), read response headers and read binary response data (except on HTML backend).
@@ -130,7 +130,7 @@ PlayN 1.9 is the final major release in the PlayN 1.x series. Only bug fix relea
   * Deprecated `Surface.setTransform` ( `Canvas.setTransform` was deprecated in the 1.6 release and `Surface.setTransform` should also have been deprecated, but was missed).
 
 ### Box2D ###
-  * Eliminated PlayN's fork of JBox2D as our changes are now merged upstream. A dependency on `playn-jbox2d` now pulls in `org.jbox2d:jbox2d-library:2.2.1.1` which is GWT-compatible. See [Migrating16to17](Migrating16to17.md) for the changes you'll need to make to your project configuration.
+  * Eliminated PlayN's fork of JBox2D as our changes are now merged upstream. A dependency on `playn-jbox2d` now pulls in `org.jbox2d:jbox2d-library:2.2.1.1` which is GWT-compatible. See [Migrating16to17](Migrating16to17) for the changes you'll need to make to your project configuration.
 
 ### HTML ###
   * Made text messages work in `Net.WebSocket` implementation. Previously only binary messages worked. Has anyone actually used web sockets?
@@ -154,7 +154,7 @@ PlayN 1.9 is the final major release in the PlayN 1.x series. Only bug fix relea
 ## PlayN v1.6 ##
 
 ### Project Layout ###
-  * The way projects are organized has changed, please see [Migrating15to16](Migrating15to16.md) for details.
+  * The way projects are organized has changed, please see [Migrating15to16](Migrating15to16) for details.
 
 ### Core ###
   * Implemented tinting for layers (only on GL backends). See `Layer.setTint` and `Layer.tint`.
@@ -285,7 +285,7 @@ PlayN 1.9 is the final major release in the PlayN 1.x series. Only bug fix relea
 ## PlayN v1.3.1 ##
 
   * (Core) Added `Image.clearTexture` for when one needs to free graphics memory without waiting around for GC to trigger it.
-  * (Archetype) Reworked the way the per-backend modules are managed. See the updated [GettingStarted](GettingStarted.md) guide for how to build and test new projects.
+  * (Archetype) Reworked the way the per-backend modules are managed. See the updated [GettingStarted](GettingStarted) guide for how to build and test new projects.
   * (Archetype) Various improvements to iOS archetype which make things work well enough that it can be documented and turned loose on the world.
   * (HTML/Flash) Fixed bug with `Canvas.draw/fillRoundRect`.
   * (Android) Made `Net.get/post` asynchronous to match other backends.
@@ -442,7 +442,7 @@ Bug fixes:
 ### iOS ###
 New features:
   * The entire iOS backend is a new feature.
-  * The functionality is not 100% complete (see the [platform status page](PlatformStatus.md) for details) but it is sufficiently complete to try things out.
+  * The functionality is not 100% complete (see the [platform status page](PlatformStatus) for details) but it is sufficiently complete to try things out.
   * There are limited instructions for building your game on iOS. See [this thread](https://groups.google.com/d/topic/playn/hkATZ9vjkck/discussion) for details.
 
 ### Java ###

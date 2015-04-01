@@ -1,12 +1,12 @@
 # Running your PlayN game on Android #
 
-**Note:** This article assumes that you already have a PlayN game working with the Java backend. See [GettingStarted](GettingStarted.md) if you have not yet cleared that hurdle.
+**Note:** This article assumes that you already have a PlayN game working with the Java backend. See [GettingStarted](GettingStarted) if you have not yet cleared that hurdle.
 
 ## Setting Up ##
 
 To compile and deploy your game to Android, you'll need to set a few things up:
 
-  * If you use Maven, you'll need to [set up the Maven Android plugin](MavenAndroidBuild.md).
+  * If you use Maven, you'll need to [set up the Maven Android plugin](MavenAndroidBuild).
   * If you use Eclipse, then you'll need to install the [Eclipse Android plugin](http://developer.android.com/tools/sdk/eclipse-adt.html).
 
 It is recommended to build your APK and deploy it to devices using Maven from the command line. This is the best tested and most reliable way to get your game onto a device. You can still use Eclipse or any other IDE to develop and test your game using the Java backend, but when you want to install it onto an Android device or the Android emulator, using Maven on the command line is the least error prone approach.
@@ -49,10 +49,10 @@ Also note that the addition of the `clean` target is not necessary, but it is wi
 
 PlayN provides a few Android-specific hooks and APIs that allow your game to be a better "Android citizen" and to work better across a wider range of devices. These are described in separate articles below:
 
-  * [Supporting HiDPI devices](HiDPISupport.md)
-  * [Determining how much memory you have](AndroidMemoryClass.md)
-  * [Downsampling images for low-memory devices](AndroidDownSampling.md)
-  * [Properly handling the Android back button](AndroidBackButton.md)
+  * [Supporting HiDPI devices](HiDPISupport)
+  * [Determining how much memory you have](AndroidMemoryClass)
+  * [Downsampling images for low-memory devices](AndroidDownSampling)
+  * [Properly handling the Android back button](AndroidBackButton)
 
 ## Publishing your Game to Google Play Store ##
 

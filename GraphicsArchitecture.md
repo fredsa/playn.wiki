@@ -149,7 +149,7 @@ always makes sense to use the `Layer` hierarchy directly. Layers will be
 rendered in the most efficient way possible on each platform.
 
 For imperative rendering (i.e., when you want to draw part of your scene
-back-to-front by hand, as in the [Cute](Cute.md) sample), you can choose between
+back-to-front by hand, as in the [Cute](Cute) sample), you can choose between
 `Canvas` and `Surface`. The distinction is actually fairly simple. `Canvas` is
 a full-featured 2D rendering API, with text, paths, curves, gradients, and so
 forth. `Surface` is a much simpler API. The difference between the two is

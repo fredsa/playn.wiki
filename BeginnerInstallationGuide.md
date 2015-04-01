@@ -219,7 +219,7 @@ Now it’s a matter of getting things to actually run.  Since we are working on 
 
 
 
-After selecting Java Application a window will pop up asking you to Select your Java Application.  Scroll down till you find your project it will be named [yourprojname](yourprojname.md)Java.java like such:
+After selecting Java Application a window will pop up asking you to Select your Java Application.  Scroll down till you find your project it will be named [yourprojname](yourprojname)Java.java like such:
 
 
 

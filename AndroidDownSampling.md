@@ -1,6 +1,6 @@
 Android supports a wide range of devices vary widely in the available memory and processing power which are available to your game. Invariably, there will be a device out there on which your game runs poorly, and this article describes one technique that can help.
 
-To determine whether or not you _need_ to downsample images, you should read [AndroidMemoryClass](AndroidMemoryClass.md).
+To determine whether or not you _need_ to downsample images, you should read [AndroidMemoryClass](AndroidMemoryClass).
 
 ## Down-sampling image assets ##
 
@@ -32,11 +32,11 @@ The following sample code demonstrates both of these mechanisms. This code goes 
 
 By setting `inSampleSize` to 2, that indicates that every 2x2 pixel block in the source image should be represented in memory by a 1x1 pixel block. This reduces memory usage by 75%, but can make the images look very grainy. Thus a game may wish to indicate in the filename of the image (available via the `path` argument) whether the image is a candidate for downsampling on low-memory platforms, and only downsample those images.
 
-The setting of `options.scale` to `Scale.ONE` is necessary if you are using [HiDPISupport](HiDPISupport.md) and are loading an `@2x` image which would normally have scale 2, but will now have scale 1 because it is being downsampled.
+The setting of `options.scale` to `Scale.ONE` is necessary if you are using [HiDPISupport](HiDPISupport) and are loading an `@2x` image which would normally have scale 2, but will now have scale 1 because it is being downsampled.
 
 ## Reducing Memory Use of `Canvas` images ##
 
-If you are using [HiDPISupport](HiDPISupport.md), your `CanvasImage` images are automatically created at HiDPI resolutions. Some Android devices support high-resolution screens, but don't provide enough memory for games to comfortably use those high-resolution screens at full resolution. In such cases, one can reduce the scale of the `CanvasImage` bitmaps created in the game.
+If you are using [HiDPISupport](HiDPISupport), your `CanvasImage` images are automatically created at HiDPI resolutions. Some Android devices support high-resolution screens, but don't provide enough memory for games to comfortably use those high-resolution screens at full resolution. In such cases, one can reduce the scale of the `CanvasImage` bitmaps created in the game.
 
 While one could manually create images of a smaller size and manually apply scale factors, PlayN provides a way to have this done automatically, so your code is written as if nothing is down-sampled and everything operates at the same scale, but for canvas images that meet certain criteria (like being very large), the down-sampling is automatically performed.
 

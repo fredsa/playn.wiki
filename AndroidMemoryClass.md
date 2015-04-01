@@ -25,4 +25,4 @@ An app requests "large memory" status by setting `android:largeHeap` to true in 
 
 If the `ActivityManager.getLargeMemoryClass` method works on the device on which your game is running, you should have that amount of heap, but if it does not work (i.e. it throws an exception most likely due to the method not existing), then you should expect that you are running on a pre-3.0 Android device and you only have the normal heap size.
 
-Based on your memory class, you can make decisions at runtime, such as to whether to [down sample your images](AndroidDownSampling.md) or to make other memory saving measures.
+Based on your memory class, you can make decisions at runtime, such as to whether to [down sample your images](AndroidDownSampling) or to make other memory saving measures.

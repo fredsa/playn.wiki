@@ -5,7 +5,7 @@
 ## Maven Note ##
 For users familiar with Maven, it is preferable to use Maven to deploy your game to a device using the "mvn android:deploy" command from the android directory of your PlayN project. However, this tutorial should still be a useful how-to for users attempting to build their game using Eclipse.
 
-Please see [MavenAndroidBuild](MavenAndroidBuild.md) for instructions on how to configure Maven with the location of your Android SDK.
+Please see [MavenAndroidBuild](MavenAndroidBuild) for instructions on how to configure Maven with the location of your Android SDK.
 
 ## Project Set-Up ##
 
@@ -24,7 +24,7 @@ Open up the _AndroidManifest.xml_ file in your Android game project.  Add the fo
 
 ```
 <uses-sdk android:minSdkVersion="6" android:targetSdkVersion="11" />
- <uses-permission android:name="android.permission.WAKE_LOCK" /> 
+ <uses-permission android:name="android.permission.WAKE_LOCK" />
 ```
 
 and add these within the `<activity>` tag:

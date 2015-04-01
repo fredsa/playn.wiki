@@ -87,7 +87,7 @@ cd playn-samples/showcase
 mvn -Pandroid install
 ```
 
-**iOS**: To run the iOS version in the iOS simulator please see the separate [iOS build instructions](iOSBuild.md).
+**iOS**: To run the iOS version in the iOS simulator please see the separate [iOS build instructions](iOSBuild).
 
 ## Running via Eclipse ##
 
@@ -224,7 +224,7 @@ artifactId: ...
 version: ...
 package: ...
 JavaGameClassName: ...
- Y: : 
+ Y: :
 ```
 
 If they are, enter `y` and press return. Your game skeleton will be generated in a directory with the same name that you provided for `artifactId`.

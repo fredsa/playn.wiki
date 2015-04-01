@@ -1,7 +1,7 @@
 Here we document our future development plans and provide a place to keep track of feature
 requests.
 
-See the [PlatformStatus](PlatformStatus.md) for the completeness of the implementation on each of the supported
+See the [PlatformStatus](PlatformStatus) for the completeness of the implementation on each of the supported
 platforms.
 
 ## Roadmap ##
