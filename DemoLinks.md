@@ -1,13 +1,3 @@
-# Want to list your game here? #
-Have a **great** looking game you'd like to list here?
-
-  * Send an email to [fredsa@google.com](mailto:fredsa@google.com) with:
-    1. The name of your game
-    1. Link to the different versions (HTML5, Android, ...) you've deployed
-    1. A screenshot which shows off your great looking game
-    1. A link to this page, so I know where you're asking to have your game listed
-
-
 # In no particular order... #
 
 ## Games and demos with source code ##
